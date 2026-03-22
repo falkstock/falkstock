@@ -17,7 +17,7 @@ This is btw a GIF of me working on a project:
 ---
 
 ### 📊 Stats
-[![Falk's GitHub stats](https://github-readme-stats.vercel.app/api/top-langs/?username=Flex-Falk&layout=compact&bg_color=000000&text_color=ffffff&hide_border=true&hide=html&langs_count=10&&size_weight=0.5&count_weight=0.5)](https://github.com/anuraghazra/github-readme-stats)
+[![Falk's GitHub stats](https://github-readme-stats.vercel.app/api/top-langs/?username=falkstock&layout=compact&bg_color=000000&text_color=ffffff&hide_border=true&hide=html&langs_count=10&&size_weight=0.5&count_weight=0.5)](https://github.com/anuraghazra/github-readme-stats)
 
 ---
 
