@@ -7,17 +7,12 @@
 
 Hello there! 
 
-I'm a PhD student in Human-Computer Interaction at Leibniz University Hannover, continuing my research in immersive systems and user-centered design.
-Here, I primarily share personal projects, ranging from web and app development to physical computing and AR interfaces.
+I'm a PhD researcher in Human-Computer Interaction at Leibniz University Hannover, continuing my work with immersive systems and user-centered design.
+Here, I primarily share personal projects.
 
 This is btw a GIF of me working on a project:
 
 ![WorkingGIF](https://github.com/Flex-Falk/Flex-Falk/assets/91922000/9c950cea-caf2-4fe9-9f5a-625ffdb7bb3b)
-
----
-
-### 📊 Stats
-[![Falk's GitHub stats](https://github-readme-stats.vercel.app/api/top-langs/?username=falkstock&layout=compact&bg_color=000000&text_color=ffffff&hide_border=true&hide=html&langs_count=10&&size_weight=0.5&count_weight=0.5)](https://github.com/anuraghazra/github-readme-stats)
 
 ---
 
